@@ -1,0 +1,60 @@
+{
+  "name": "@drona/manual-testcase-creator-skills",
+  "version": "1.0.0",
+  "description": "Industry-standard AI agent skills for high-quality manual test case creation, QA review, and RTM coverage analysis.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Drona",
+  "keywords": [
+    "ai-skills",
+    "agent-skills",
+    "manual-testing",
+    "test-cases",
+    "qa",
+    "iso-29119",
+    "rtm",
+    "claude-code",
+    "github-copilot",
+    "codex",
+    "antigravity",
+    "cursor",
+    "opencode"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "manual-testcase-creator-skills": "./bin/cli.mjs",
+    "mtc-skills": "./bin/cli.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./installer": "./src/installer.mjs",
+    "./platforms": "./src/platforms.mjs",
+    "./validator": "./src/validator.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "skills/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "validate": "node scripts/validate-all-skills.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "npm run validate && npm test",
+    "prepublishOnly": "npm run check"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Dronanaik/mtc-skills.git"
+  },
+  "homepage": "https://github.com/Dronanaik/mtc-skills#readme",
+  "bugs": {
+    "url": "https://github.com/Dronanaik/mtc-skills/issues"
+  }
+}
