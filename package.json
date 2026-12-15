@@ -1,5 +1,5 @@
 {
-  "name": "@drona/manual-testcase-creator-skills",
+  "name": "@dronal/manual-testcase-creator-skills",
   "version": "1.0.0",
   "description": "Industry-standard AI agent skills for high-quality manual test case creation, QA review, and RTM coverage analysis.",
   "type": "module",

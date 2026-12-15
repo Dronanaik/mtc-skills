@@ -1,4 +1,4 @@
-# @drona/manual-testcase-creator-skills
+# @dronal/manual-testcase-creator-skills
 
 Industry-standard AI agent skills for generating, reviewing, and tracing **high-quality manual test cases** with clean atomic steps and broad scenario coverage.
 
@@ -39,22 +39,22 @@ Each skill works standalone or chains together as an end-to-end QA workflow:
 
 ```bash
 # Install all 3 skills into your current project for all supported platforms
-npx @drona/manual-testcase-creator-skills install --target all --scope local
+npx @dronal/manual-testcase-creator-skills install --target all --scope local
 
 # Install for specific platforms only (claude, copilot, codex, antigravity, cursor, opencode)
-npx @drona/manual-testcase-creator-skills install --target claude,opencode,antigravity --scope local
+npx @dronal/manual-testcase-creator-skills install --target claude,opencode,antigravity --scope local
 
 # Install globally across all projects
-npx @drona/manual-testcase-creator-skills install --target all --scope global
+npx @dronal/manual-testcase-creator-skills install --target all --scope global
 
 # Install a subset of skills
-npx @drona/manual-testcase-creator-skills install --target claude --skill manual-testcase-creator,testcase-reviewer
+npx @dronal/manual-testcase-creator-skills install --target claude --skill manual-testcase-creator,testcase-reviewer
 
 # List bundled skills and platform directories
-npx @drona/manual-testcase-creator-skills list
+npx @dronal/manual-testcase-creator-skills list
 
 # Validate all bundled skills
-npx @drona/manual-testcase-creator-skills validate
+npx @dronal/manual-testcase-creator-skills validate
 ```
 
 ### Option 2: Install via the open Agent Skills CLI
