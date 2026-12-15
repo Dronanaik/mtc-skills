@@ -60,7 +60,7 @@ npx @dronal/manual-testcase-creator-skills validate
 ### Option 2: Install via the open Agent Skills CLI
 
 ```bash
-npx skills add drona/manual-testcase-creator-skills
+npx skills add Dronanaik/mtc-skills
 ```
 
 ---
